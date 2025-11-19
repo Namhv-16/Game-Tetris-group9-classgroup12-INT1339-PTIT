@@ -1,0 +1,3 @@
+﻿  game.cpp
+C:\Users\admin\source\repos\Game\Game\game.cpp(10,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Game.vcxproj -> C:\Users\admin\source\repos\Game\x64\Debug\Game.exe
